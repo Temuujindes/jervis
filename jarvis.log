@@ -1,0 +1,189 @@
+2026-04-23 02:35:20,121 - voice.tts - WARNING - edge-tts not available, will use fallback
+2026-04-23 02:35:21,837 - voice.stt - WARNING - faster-whisper not available
+2026-04-23 02:35:21,842 - voice.wake_word - WARNING - openwakeword or sounddevice not available
+2026-04-23 02:35:22,329 - brain.memory - INFO - Database initialized
+2026-04-23 02:35:22,333 - brain.vector_memory - WARNING - chromadb not available
+2026-04-23 02:35:22,685 - agent.planner - WARNING - langgraph not available
+2026-04-23 02:35:22,692 - vision.camera - WARNING - opencv-python not available
+2026-04-23 02:35:22,696 - vision.face_recognition_module - WARNING - face-recognition not available
+2026-04-23 02:35:22,700 - vision.object_detection - WARNING - ultralytics not available
+2026-04-23 02:35:22,703 - vision.emotion - WARNING - deepface not available
+2026-04-23 02:35:22,707 - vision.gesture - WARNING - mediapipe not available
+2026-04-23 02:35:22,711 - vision.motion - WARNING - opencv-python not available
+2026-04-23 02:35:22,715 - vision.ocr - WARNING - pytesseract not available
+2026-04-23 02:35:23,291 - telegram_bot.bot - WARNING - python-telegram-bot not available
+2026-04-23 02:35:23,299 - gui.dashboard - WARNING - PyQt5 not available
+2026-04-23 02:35:41,501 - voice.tts - WARNING - edge-tts not available, will use fallback
+2026-04-23 02:35:41,842 - voice.stt - WARNING - faster-whisper not available
+2026-04-23 02:35:41,844 - voice.wake_word - WARNING - openwakeword or sounddevice not available
+2026-04-23 02:35:42,104 - brain.memory - INFO - Database initialized
+2026-04-23 02:35:42,106 - brain.vector_memory - WARNING - chromadb not available
+2026-04-23 02:35:42,268 - agent.planner - WARNING - langgraph not available
+2026-04-23 02:35:42,271 - vision.camera - WARNING - opencv-python not available
+2026-04-23 02:35:42,273 - vision.face_recognition_module - WARNING - face-recognition not available
+2026-04-23 02:35:42,278 - vision.object_detection - WARNING - ultralytics not available
+2026-04-23 02:35:42,281 - vision.emotion - WARNING - deepface not available
+2026-04-23 02:35:42,283 - vision.gesture - WARNING - mediapipe not available
+2026-04-23 02:35:42,285 - vision.motion - WARNING - opencv-python not available
+2026-04-23 02:35:42,287 - vision.ocr - WARNING - pytesseract not available
+2026-04-23 02:35:42,634 - telegram_bot.bot - WARNING - python-telegram-bot not available
+2026-04-23 02:35:42,636 - gui.dashboard - WARNING - PyQt5 not available
+2026-04-23 02:36:00,368 - voice.tts - WARNING - edge-tts not available, will use fallback
+2026-04-23 02:36:00,711 - voice.stt - WARNING - faster-whisper not available
+2026-04-23 02:36:00,713 - voice.wake_word - WARNING - openwakeword or sounddevice not available
+2026-04-23 02:36:00,956 - brain.memory - INFO - Database initialized
+2026-04-23 02:36:00,958 - brain.vector_memory - WARNING - chromadb not available
+2026-04-23 02:36:01,113 - agent.planner - WARNING - langgraph not available
+2026-04-23 02:36:01,116 - vision.camera - WARNING - opencv-python not available
+2026-04-23 02:36:01,118 - vision.face_recognition_module - WARNING - face-recognition not available
+2026-04-23 02:36:01,120 - vision.object_detection - WARNING - ultralytics not available
+2026-04-23 02:36:01,122 - vision.emotion - WARNING - deepface not available
+2026-04-23 02:36:01,124 - vision.gesture - WARNING - mediapipe not available
+2026-04-23 02:36:01,127 - vision.motion - WARNING - opencv-python not available
+2026-04-23 02:36:01,129 - vision.ocr - WARNING - pytesseract not available
+2026-04-23 02:36:01,503 - telegram_bot.bot - WARNING - python-telegram-bot not available
+2026-04-23 02:36:01,503 - __main__ - INFO - Initializing JARVIS...
+2026-04-23 02:36:01,504 - __main__ - INFO - JARVIS initialized successfully
+2026-04-23 02:36:01,504 - __main__ - INFO - Starting text mode...
+2026-04-23 02:36:31,054 - __main__ - INFO - Processing command: hi
+2026-04-23 02:36:31,056 - agent.intent_parser - INFO - No specific intent, defaulting to ai_chat
+2026-04-23 02:36:35,179 - brain.ollama_client - ERROR - Error chatting with Ollama: 405 Client Error: Method Not Allowed for url: http://localhost:11434/
+2026-04-23 02:36:35,180 - __main__ - WARNING - Validation failed for: Error: 405 Client Error: Method Not Allowed for url: http://localhost:11434/
+2026-04-23 02:36:35,315 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\Dell\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-23 02:36:35,316 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\Dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen'
+2026-04-23 02:37:25,204 - voice.tts - WARNING - edge-tts not available, will use fallback
+2026-04-23 02:37:25,617 - voice.stt - WARNING - faster-whisper not available
+2026-04-23 02:37:25,619 - voice.wake_word - WARNING - openwakeword or sounddevice not available
+2026-04-23 02:37:25,894 - brain.memory - INFO - Database initialized
+2026-04-23 02:37:25,897 - brain.vector_memory - WARNING - chromadb not available
+2026-04-23 02:37:26,047 - agent.planner - WARNING - langgraph not available
+2026-04-23 02:37:26,051 - vision.camera - WARNING - opencv-python not available
+2026-04-23 02:37:26,053 - vision.face_recognition_module - WARNING - face-recognition not available
+2026-04-23 02:37:26,055 - vision.object_detection - WARNING - ultralytics not available
+2026-04-23 02:37:26,056 - vision.emotion - WARNING - deepface not available
+2026-04-23 02:37:26,058 - vision.gesture - WARNING - mediapipe not available
+2026-04-23 02:37:26,061 - vision.motion - WARNING - opencv-python not available
+2026-04-23 02:37:26,063 - vision.ocr - WARNING - pytesseract not available
+2026-04-23 02:37:26,430 - telegram_bot.bot - WARNING - python-telegram-bot not available
+2026-04-23 02:37:26,431 - __main__ - INFO - Initializing JARVIS...
+2026-04-23 02:37:26,431 - __main__ - INFO - JARVIS initialized successfully
+2026-04-23 02:37:26,431 - __main__ - INFO - Starting text mode...
+2026-04-23 02:37:35,756 - __main__ - INFO - Processing command: hi
+2026-04-23 02:37:35,759 - agent.intent_parser - INFO - No specific intent, defaulting to ai_chat
+2026-04-23 02:38:12,722 - brain.ollama_client - INFO - AI Response: Hello! I'm JARVIS. How can I assist you today?...
+2026-04-23 02:38:15,569 - comtypes.client._code_cache - INFO - Imported existing <module 'comtypes.gen' from 'C:\\Users\\Dell\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\comtypes\\gen\\__init__.py'>
+2026-04-23 02:38:15,570 - comtypes.client._code_cache - INFO - Using writeable comtypes cache directory: 'C:\Users\Dell\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\comtypes\gen'
+2026-04-23 02:39:28,058 - __main__ - INFO - Processing command: open chrome
+2026-04-23 02:39:28,058 - agent.intent_parser - INFO - Parsed intent: {'intent': 'open_app', 'app': 'chrome'}
+2026-04-23 02:39:53,812 - __main__ - INFO - Processing command: open youtube and play eminem lose yourself
+2026-04-23 02:39:53,812 - agent.intent_parser - INFO - Parsed intent: {'intent': 'open_app', 'app': 'youtube and play eminem lose yourself'}
+2026-04-23 02:40:15,262 - __main__ - INFO - Processing command: search youtube in chrome
+2026-04-23 02:40:15,262 - agent.intent_parser - INFO - Parsed intent: {'intent': 'web_search', 'query': 'youtube in chrome'}
+2026-04-23 02:40:27,061 - control.browser - ERROR - Error initializing browser: BrowserType.launch: Executable doesn't exist at C:\Users\Dell\AppData\Local\ms-playwright\chromium-1208\chrome-win64\chrome.exe
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     playwright install                                     ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+2026-04-23 02:40:27,062 - __main__ - WARNING - Validation failed for: Failed to initialize browser
+2026-04-23 02:40:36,142 - __main__ - INFO - Processing command: open chrome
+2026-04-23 02:40:36,143 - agent.intent_parser - INFO - Parsed intent: {'intent': 'open_app', 'app': 'chrome'}
+2026-04-23 02:40:52,816 - __main__ - INFO - Processing command: search youtube
+2026-04-23 02:40:52,817 - agent.intent_parser - INFO - Parsed intent: {'intent': 'web_search', 'query': 'youtube'}
+2026-04-23 02:40:52,819 - control.browser - ERROR - Error initializing browser: It looks like you are using Playwright Sync API inside the asyncio loop.
+Please use the Async API instead.
+2026-04-23 02:40:52,820 - __main__ - WARNING - Validation failed for: Failed to initialize browser
+2026-04-23 02:41:13,350 - __main__ - INFO - Processing command: do u know mongolia
+2026-04-23 02:41:13,350 - agent.intent_parser - INFO - No specific intent, defaulting to ai_chat
+2026-04-23 02:41:21,093 - brain.ollama_client - INFO - AI Response: Searching YouTube for you......
+2026-04-23 02:42:25,685 - __main__ - INFO - Processing command: play eminem lose yourself music
+2026-04-23 02:42:25,685 - agent.intent_parser - INFO - No specific intent, defaulting to ai_chat
+2026-04-23 02:42:58,074 - brain.ollama_client - INFO - AI Response: An interesting topic! Mongolia is a country located in East Asia, known for its vast steppes and nom...
+2026-04-23 02:44:34,434 - __main__ - INFO - Processing command: do you know mongolian
+2026-04-23 02:44:34,434 - agent.intent_parser - INFO - No specific intent, defaulting to ai_chat
+2026-04-23 02:44:49,850 - brain.ollama_client - INFO - AI Response: Playing Eminem - Lose Yourself...
+
+ACTION: play_music | song=Eminem-Lose_Yourself...
+2026-04-23 02:57:41,455 - voice.wake_word - WARNING - openwakeword or sounddevice not available
+2026-04-23 02:57:41,615 - brain.memory - INFO - Database initialized
+2026-04-23 02:57:41,617 - brain.vector_memory - WARNING - chromadb not available
+2026-04-23 02:57:41,851 - agent.planner - WARNING - langgraph not available
+2026-04-23 02:57:41,856 - vision.face_recognition_module - WARNING - face-recognition not available
+2026-04-23 02:57:41,859 - vision.object_detection - WARNING - ultralytics not available
+2026-04-23 02:57:41,861 - vision.emotion - WARNING - deepface not available
+2026-04-23 02:57:41,863 - vision.gesture - WARNING - mediapipe not available
+2026-04-23 02:57:41,865 - vision.ocr - WARNING - pytesseract not available
+2026-04-23 02:57:42,369 - telegram_bot.bot - WARNING - python-telegram-bot not available
+2026-04-23 02:57:42,369 - __main__ - INFO - Initializing JARVIS...
+2026-04-23 02:57:42,369 - __main__ - INFO - JARVIS initialized successfully
+2026-04-23 02:57:42,369 - __main__ - INFO - Starting text mode...
+2026-04-23 02:59:43,085 - voice.wake_word - WARNING - openwakeword or sounddevice not available
+2026-04-23 02:59:43,282 - brain.memory - INFO - Database initialized
+2026-04-23 02:59:43,284 - brain.vector_memory - WARNING - chromadb not available
+2026-04-23 02:59:43,497 - agent.planner - WARNING - langgraph not available
+2026-04-23 02:59:43,502 - vision.face_recognition_module - WARNING - face-recognition not available
+2026-04-23 02:59:43,505 - vision.object_detection - WARNING - ultralytics not available
+2026-04-23 02:59:43,507 - vision.emotion - WARNING - deepface not available
+2026-04-23 02:59:43,509 - vision.gesture - WARNING - mediapipe not available
+2026-04-23 02:59:43,513 - vision.ocr - WARNING - pytesseract not available
+2026-04-23 02:59:43,841 - telegram_bot.bot - WARNING - python-telegram-bot not available
+2026-04-23 02:59:43,842 - __main__ - INFO - Initializing JARVIS...
+2026-04-23 02:59:43,842 - __main__ - INFO - JARVIS initialized successfully
+2026-04-23 02:59:43,844 - __main__ - INFO - Starting text mode...
+2026-04-23 03:01:31,028 - voice.wake_word - WARNING - openwakeword or sounddevice not available
+2026-04-23 03:01:31,242 - brain.memory - INFO - Database initialized
+2026-04-23 03:01:31,245 - brain.vector_memory - WARNING - chromadb not available
+2026-04-23 03:01:31,442 - agent.planner - WARNING - langgraph not available
+2026-04-23 03:01:31,448 - vision.face_recognition_module - WARNING - face-recognition not available
+2026-04-23 03:01:31,450 - vision.object_detection - WARNING - ultralytics not available
+2026-04-23 03:01:31,452 - vision.emotion - WARNING - deepface not available
+2026-04-23 03:01:31,454 - vision.gesture - WARNING - mediapipe not available
+2026-04-23 03:01:31,457 - vision.ocr - WARNING - pytesseract not available
+2026-04-23 03:01:31,773 - telegram_bot.bot - WARNING - python-telegram-bot not available
+2026-04-23 03:01:31,774 - __main__ - INFO - Initializing JARVIS...
+2026-04-23 03:01:31,774 - __main__ - INFO - JARVIS initialized successfully
+2026-04-23 03:01:31,774 - __main__ - INFO - Starting text mode...
+2026-04-23 03:02:32,256 - __main__ - INFO - Processing command: open notepad
+2026-04-23 03:02:32,257 - agent.intent_parser - INFO - Parsed intent: {'intent': 'open_app', 'app': 'notepad'}
+2026-04-23 03:02:33,641 - voice.tts - ERROR - pygame not available for audio playback
+2026-04-23 03:03:03,193 - __main__ - INFO - Processing command: write hello
+2026-04-23 03:03:03,195 - agent.intent_parser - INFO - Parsed intent: {'intent': 'type_text', 'text': 'hello'}
+2026-04-23 03:03:04,304 - voice.tts - ERROR - pygame not available for audio playback
+2026-04-23 03:13:22,576 - voice.wake_word - WARNING - openwakeword or sounddevice not available
+2026-04-23 03:13:22,859 - brain.memory - INFO - Database initialized
+2026-04-23 03:13:22,862 - brain.vector_memory - WARNING - chromadb not available
+2026-04-23 03:13:23,173 - agent.planner - WARNING - langgraph not available
+2026-04-23 03:13:23,179 - vision.face_recognition_module - WARNING - face-recognition not available
+2026-04-23 03:13:23,184 - vision.object_detection - WARNING - ultralytics not available
+2026-04-23 03:13:23,187 - vision.emotion - WARNING - deepface not available
+2026-04-23 03:13:23,189 - vision.gesture - WARNING - mediapipe not available
+2026-04-23 03:13:23,192 - vision.ocr - WARNING - pytesseract not available
+2026-04-23 03:13:23,655 - telegram_bot.bot - WARNING - python-telegram-bot not available
+2026-04-23 03:13:23,655 - __main__ - INFO - Initializing JARVIS...
+2026-04-23 03:13:23,656 - __main__ - INFO - JARVIS initialized successfully
+2026-04-23 03:13:23,656 - __main__ - INFO - Starting text mode...
+2026-04-23 03:13:23,657 - telegram_bot.bot - ERROR - python-telegram-bot not available
+2026-04-23 03:14:32,343 - __main__ - INFO - Processing command: hi
+2026-04-23 03:14:32,345 - agent.intent_parser - INFO - No specific intent, defaulting to ai_chat
+2026-04-23 03:15:01,634 - brain.ollama_client - INFO - AI Response: ACTION:type_text|PARAMS:"Hello!"...
+2026-04-23 03:15:02,834 - voice.tts - ERROR - pygame not available for audio playback
+2026-04-23 03:16:41,862 - __main__ - INFO - Processing command: open notepad
+2026-04-23 03:16:41,863 - agent.intent_parser - INFO - Parsed intent: {'intent': 'open_app', 'app': 'notepad'}
+2026-04-23 03:16:42,907 - voice.tts - ERROR - pygame not available for audio playback
+2026-04-23 03:16:59,048 - __main__ - INFO - Processing command: open chrome
+2026-04-23 03:16:59,048 - agent.intent_parser - INFO - Parsed intent: {'intent': 'open_app', 'app': 'chrome'}
+2026-04-23 03:17:00,059 - voice.tts - ERROR - pygame not available for audio playback
+2026-04-23 03:17:17,573 - __main__ - INFO - Processing command: google search youtube
+2026-04-23 03:17:17,574 - agent.intent_parser - INFO - Parsed intent: {'intent': 'web_search', 'query': 'search youtube'}
+2026-04-23 03:17:21,466 - control.browser - INFO - Browser initialized
+2026-04-23 03:17:25,016 - voice.tts - ERROR - pygame not available for audio playback
+2026-04-23 03:17:47,475 - __main__ - INFO - Processing command: open youtube
+2026-04-23 03:17:47,476 - agent.intent_parser - INFO - Parsed intent: {'intent': 'open_app', 'app': 'youtube'}
+2026-04-23 03:17:48,593 - voice.tts - ERROR - pygame not available for audio playback
+2026-04-23 03:18:09,437 - __main__ - INFO - Processing command: click youtube
+2026-04-23 03:18:09,438 - agent.intent_parser - INFO - No specific intent, defaulting to ai_chat
+2026-04-23 03:18:19,676 - brain.ollama_client - INFO - AI Response: Let's chat! What would you like to talk about?...
+2026-04-23 03:18:20,744 - voice.tts - ERROR - pygame not available for audio playback

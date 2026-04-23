@@ -1,0 +1,47 @@
+# JARVIS AI Assistant Dependencies - Essential Only
+
+# AI Brain
+ollama
+
+# Voice (NO pyaudio - requires Visual C++ Build Tools)
+faster-whisper
+sounddevice
+edge-tts
+pyttsx3
+# openwakeword  # Large download, optional
+
+# Desktop Control
+pyautogui
+psutil
+
+# Browser Automation
+playwright
+
+# Camera Vision (minimal)
+opencv-python
+# ultralytics  # Large download, optional
+# face-recognition  # Requires dlib, complex build
+# mediapipe  # Large download
+# pytesseract  # Requires Tesseract executable
+# pyzbar
+
+# Web
+requests
+beautifulsoup4
+
+# Memory
+# chromadb  # Large download, optional
+# langgraph  # Optional for planning
+
+# Smart Home
+# (No additional pip packages needed - uses requests)
+
+# Telegram Bot
+# python-telegram-bot  # Optional
+
+# GUI
+# PyQt5  # Optional
+
+# Utilities
+python-dotenv
+Pillow

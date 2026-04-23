@@ -1,0 +1,42 @@
+{
+  "task_logs": [
+    {
+      "task_id": "test_1776954246.652472",
+      "task": "test",
+      "status": "success",
+      "steps": [
+        "step1"
+      ],
+      "duration": 1.0,
+      "timestamp": "2026-04-23 22:24:06.652516",
+      "errors": [],
+      "strategy_used": "default",
+      "metadata": {}
+    },
+    {
+      "task_id": "fail_1776954246.675929",
+      "task": "fail",
+      "status": "failure",
+      "steps": [
+        "step1"
+      ],
+      "duration": 1.0,
+      "timestamp": "2026-04-23 22:24:06.675940",
+      "errors": [
+        "error"
+      ],
+      "strategy_used": "default",
+      "metadata": {}
+    }
+  ],
+  "strategies": [
+    {
+      "name": "default",
+      "task_pattern": ".*",
+      "success_rate": 0.9,
+      "avg_duration": 1.0,
+      "last_used": "2026-04-23T22:24:06.675951",
+      "use_count": 2
+    }
+  ]
+}
